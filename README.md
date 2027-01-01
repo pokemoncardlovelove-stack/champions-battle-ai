@@ -10,6 +10,7 @@
 ## 版
 | 版 | ファイル | SHA-256 | 主な変更 |
 |---|---|---|---|
+| 1.0.80 | [apk/PKC-1.0.80.apk](apk/PKC-1.0.80.apk) | `66d63068b294d3c1b6f1a60a24d08ce43bd3f184a9a4d286170aa1af413cf415` | 自動更新: 手直し: Android 14 |
 | 1.0.79 | [apk/PKC-1.0.79.apk](apk/PKC-1.0.79.apk) | `7d9ded8db845477f6d1c10a6f48329cdd29ae194451fea34ae756e4cdf2c22e0` | 自動更新: 手直し: pkc-layout-select.patch |
 | 1.0.78 | [apk/PKC-1.0.78.apk](apk/PKC-1.0.78.apk) | `cec34ff2b2fea696320d942879492c467d9600c7c18968e958575b86cf92b237` | 自動更新: 手直し: 画面の読み取りの許可を「画面全体」だけに（Android 14 |
 | 1.0.77 | [apk/PKC-1.0.77.apk](apk/PKC-1.0.77.apk) | `e29a3320314c11cedf8507e38102f9250954e1d681679b8e043177113e37eaf8` | 自動更新: 手直し: 「AIで構築」の組み方を測って入れ替え: ダブルは mam084 |
